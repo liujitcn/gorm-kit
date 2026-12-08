@@ -11,6 +11,8 @@
 
 生成器依赖 `github.com/liujitcn/go-utils v0.0.44`，通过 `stringcase` 包处理模型、仓储及数据源客户端的命名转换。
 
+生成器使用 `kratos-kit/database/gorm/driver` 系列模块，其中 BigQuery 和 SQLite 为 `v0.0.24`，MySQL 为 `v0.0.30`，Oracle 和 SQL Server 为 `v0.0.25`，PostgreSQL 为 `v0.0.26`。
+
 ## 能力概览
 
 - 泛型 `BaseRepository[T]`：覆盖创建、批量创建、查询、分页、统计、更新和删除。
